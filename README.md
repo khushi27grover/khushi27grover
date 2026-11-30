@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I’m Khushi Grover
+
+B.Tech CSE (AI & ML) student at A. P. Shah Institute of Technology, Mumbai (2025–2029).
+
+## Projects
+- **[Nagrik Setu](https://nagrik-setu-civic-platform--khushigroverr.replit.app)**: citizen grievance classification, prioritisation and duplicate detection. Shortlisted for Round 2, SIH 2026.
+- **LegalGPS**: legal-tech hackathon prototype (React, FastAPI, PostgreSQL, RAG).
+- **[CafeReview](https://drive.google.com/file/d/1wzJBfaYPaOpaQIWntkkdmeKWGxIqskcu/view?usp=drivesdk)**: café discovery and review app (Java, JSP, JDBC, MySQL).
+
+## Skills
+C, C++, Java, Python, JavaScript, SQL, React, Git
+
+**Contact:** misskhushigrover@gmail.com
 
 <!--
 **khushi27grover/khushi27grover** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
