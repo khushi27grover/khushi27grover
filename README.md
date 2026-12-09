@@ -5,7 +5,7 @@ B.Tech CSE (AI & ML) student at AP Shah Institute of Technology, Mumbai (2025–
 ## Projects
 - **[Nagrik Setu](https://nagrik-setu-civic-platform--khushigroverr.replit.app)**: citizen grievance classification, prioritisation and duplicate detection Shortlisted for Round 2, SIH 2026 
 - **[LegalGPS](legalgps.html)**: legal-tech hackathon prototype
-- **[CafeReview](cafe-review.html)(https://drive.google.com/file/d/1wzJBfaYPaOpaQIWntkkdmeKWGxIqskcu/view?usp=drivesdk)**: café discovery and review app
+- **[CafeReview](cafe-review.html)**: café discovery and review app ([Drive demo](https://drive.google.com/file/d/1wzJBfaYPaOpaQIWntkkdmeKWGxIqskcu/view?usp=drivesdk))
 - **[Organic.Happiness](organic-happiness.html)**: entrepreneur development project 
 
 ## Skills
